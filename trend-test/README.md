@@ -14,6 +14,8 @@
 - The Sharpe ratio's 95% range is -0.30 to 0.54, so the strategy's edge can't be told apart from zero.
 - Look-backs of 3, 6, 9, 12 and 15 months all trailed SPY (-1.4% to 3.8% a year). So did a run with no costs (3.8%).
 
+See [COMPARISON.md](COMPARISON.md) for the other strategies in the same repo.
+
 ## Rules and assumptions
 
 Each month: long what rose over 12 months, short what fell, each position sized to 40% volatility,
